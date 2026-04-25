@@ -1,6 +1,6 @@
 # Experiment-18
 # Aim
-Exploring Statistical and Specialized Data Visualization Techniques
+Exploring Statistical and Specialized Data Visualization Techniques.
 # Theory
 1. Exploring statistical and specialized data visualization techniques in python involves using advanced charts like box plots, heatmaps, pair plots, violin plots, and KDE plots to analyze distributions, relationships, trends, and patterns in data.
 2. import matplotlib.pyplot as plt – Imports Matplotlib plotting module as plt for creating graphs and charts.
